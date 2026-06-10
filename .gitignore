@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+*.pyo
+fig*.png
+mapa_acidentes.html
+acidentes_filtrado.csv
+node_modules/
+.env
